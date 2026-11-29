@@ -25,13 +25,9 @@ public final class BillListAdapter extends ArrayAdapter<BillEntry> {
 
         BillEntry bill = getItem(position);
         TextView month = row.findViewById(R.id.tvBillMonth);
-        TextView usage = row.findViewById(R.id.tvBillUsage);
         TextView amount = row.findViewById(R.id.tvBillAmount);
 
         month.setText(bill.month);
-        usage.setText(String.format(
-                Locale.US, "%d kWh · %d%% rebate", bill.units, bill.rebatePercent
-        ));
         amount.setText(String.format(Locale.US, "RM %.2f", bill.total));
 
         return row;

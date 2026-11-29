@@ -39,15 +39,6 @@
             android:textStyle="bold"
             tools:text="October" />
 
-        <TextView
-            android:id="@+id/tvBillUsage"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="3dp"
-            android:textColor="#654C6F"
-            android:textSize="11sp"
-            tools:text="350 kWh · 3% rebate" />
-
     </LinearLayout>
 
     <LinearLayout

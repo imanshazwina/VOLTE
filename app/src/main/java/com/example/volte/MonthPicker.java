@@ -52,10 +52,13 @@ public final class MonthPicker {
             button.setMinimumWidth(0);
             button.setPadding(0, 0, 0, 0);
 
+            int columns = grid.getColumnCount();
+
             GridLayout.LayoutParams params = new GridLayout.LayoutParams(
-                    GridLayout.spec(index / 4),
-                    GridLayout.spec(index % 4, GridLayout.FILL, 1f)
+                    GridLayout.spec(index / columns),
+                    GridLayout.spec(index % columns, GridLayout.FILL, 1f)
             );
+
             params.width = 0;
             params.height = height;
             params.setMargins(gap, 0, gap, 0);

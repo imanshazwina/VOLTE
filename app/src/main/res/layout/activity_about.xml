@@ -175,7 +175,7 @@
         android:minHeight="48dp"
         android:paddingStart="4dp"
         android:paddingEnd="4dp"
-        android:text="GitHub Repository \nhttps://github.com/FaatihahGH/ElecBill"
+        android:text="GitHub Repository \nhttps://github.com/imanshazwina/VOLTE"
         android:textColor="#FFF8FC"
         android:textColorLink="#F2B8D7"
         android:textSize="12sp" />

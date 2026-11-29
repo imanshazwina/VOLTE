@@ -25,6 +25,8 @@ public final class HomePage {
         selectedMonth = initialMonth;
 
         GridLayout grid = root.findViewById(R.id.gridMonths);
+        grid.setColumnCount(6);
+
         TextView monthTitle = root.findViewById(R.id.tvSelectedMonth);
 
         MonthPicker.setup(grid, monthTitle, MonthPicker.getMonthName(initialMonth),
@@ -33,6 +35,7 @@ public final class HomePage {
         EditText unitsInput = root.findViewById(R.id.etUnits);
         TextView rebateValue = root.findViewById(R.id.tvRebateValue);
         TextView finalCost = root.findViewById(R.id.tvFinalCost);
+        TextView totalCharges = root.findViewById(R.id.tvTotalCharges);
         MaterialButton saveButton = root.findViewById(R.id.btnSave);
         saveButton.setEnabled(false);
 
@@ -55,6 +58,7 @@ public final class HomePage {
                     rebateValue.setText(BillCalculator.getRebatePercent(units) + "%");
                 }
 
+                totalCharges.setText("RM 0.00");
                 finalCost.setText("RM 0.00");
                 saveButton.setEnabled(false);
             }
@@ -75,6 +79,7 @@ public final class HomePage {
             int rebate = BillCalculator.getRebatePercent(units);
             double total = BillCalculator.applyRebate(charges, rebate);
 
+            totalCharges.setText(String.format(Locale.US, "RM %.2f", charges));
             finalCost.setText(String.format(Locale.US, "RM %.2f", total));
             saveButton.setEnabled(true);
         });
